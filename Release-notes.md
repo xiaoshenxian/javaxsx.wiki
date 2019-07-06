@@ -1,3 +1,7 @@
+# r0.1.1
+
+1. Repaired a bug in *GroupingUtil*
+
 # r0.1.0
 
 1. Added *getShape* and *getComponentType* methods into *ArrayUtil* class.
